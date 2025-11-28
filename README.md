@@ -1,0 +1,2 @@
+# rizoka
+file tugas sekolah
